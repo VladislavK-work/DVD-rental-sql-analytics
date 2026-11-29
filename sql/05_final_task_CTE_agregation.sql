@@ -9,6 +9,6 @@ avg_shop_revenue AS (
 	SELECT AVG(total_revenue) AS avg_revenue
 	FROM shop_total_revenue str
 )
-SELECT shop_total_revenue.store_id, shop_total_revenue.total_revenue, ROUND(avg_revenue, 2), ROUND((shop_total_revenue.total_revenue - avg_revenue),2) AS difference
+SELECT shop_total_revenue.store_id, shop_total_revenue.total_revenue, ROUND(avg_revenue, 2) AS avg_revenue, ROUND((shop_total_revenue.total_revenue - avg_revenue),2) AS difference
 FROM avg_shop_revenue
-CROSS JOIN shop_total_revenue
+CROSS JOIN shop_total_revenue;
