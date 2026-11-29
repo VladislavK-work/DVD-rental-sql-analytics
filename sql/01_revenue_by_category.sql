@@ -5,4 +5,4 @@ JOIN inventory ON film_category.film_id = inventory.film_id
 JOIN rental ON inventory.inventory_id = rental.inventory_id
 JOIN payment ON rental.rental_id = payment.rental_id
 GROUP BY category.name
-ORDER BY revenue DESC
+ORDER BY revenue DESC;
