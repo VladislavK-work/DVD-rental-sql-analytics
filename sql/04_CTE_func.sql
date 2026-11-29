@@ -10,4 +10,4 @@ avg_spending AS (
 SELECT total_spending.customer_id, total_spending.total_spent, avg_spent
 FROM avg_spending
 CROSS JOIN total_spending
-WHERE total_spent > avg_spent
+WHERE total_spent > avg_spent;
