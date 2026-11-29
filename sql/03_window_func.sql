@@ -12,4 +12,4 @@ FROM (
 	JOIN rental r ON i.inventory_id = r.inventory_id
 	GROUP BY c.category_id, category_name, f.film_id, title
 ) AS t
-WHERE rn <= 3
+WHERE rn <= 3;
